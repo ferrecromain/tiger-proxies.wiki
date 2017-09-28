@@ -7,4 +7,4 @@ To get new proxies, click the **Download** button. At this time, the system will
 The proxies visible on the table can be exported to a CSV file, by clicking the **Save to file** button. This is handy enough to copy his list from one computer to another.
 
 ## Copy to clipboard
-The proxies shown in the table can be copied to the clipboard in the *ip: port* format, by clicking the ** Copy to clipboard ** button. This format is used by a lot of software where you need to configure proxies.
+The proxies shown in the table can be copied to the clipboard in the *ip: port* format, by clicking the **Copy to clipboard** button. This format is used by a lot of software where you need to configure proxies.
